@@ -1,6 +1,6 @@
 # SupremeFriends Plugin
 
-The **SupremeFriends** plugin enhances player interaction by providing a friend system and social features for your Minecraft server.
+SupremeFriends is a powerful plugin designed to enhance player interaction and social connections on your Minecraft server. With features like friend requests, best friends lists, and seamless BungeeCord integration, players can easily connect, communicate, and jump between servers to join their friends. Customize notifications, manage friend-related options, and enjoy a smooth and engaging multiplayer experience. Whether you're building communities, forging alliances, or simply making new friends, SupremeFriends empowers players to create meaningful connections in the virtual world.er.
 
 ## Table of Contents
 
